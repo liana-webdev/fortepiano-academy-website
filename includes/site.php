@@ -6,7 +6,6 @@ const SITE_NAME = 'Fortepiano Academy';
 const SITE_EMAIL = 'contact@fortepianoacademy.au';
 const SITE_PHONE = '+61 482 176 777';
 const SITE_PHONE_LINK = '+61482176777';
-const SITE_ADDRESS = '5 Verona Drive, Wentworth Point NSW 2127';
 const SITE_ABN = '98117712543';
 const HOME_LESSON_TRAVEL_FROM = 'Wentworth Point';
 const HOME_LESSON_TRAVEL_FEE = 15;
@@ -135,14 +134,6 @@ function business_schema(): array
         'url' => SITE_URL . '/',
         'telephone' => SITE_PHONE,
         'email' => SITE_EMAIL,
-        'address' => [
-            '@type' => 'PostalAddress',
-            'streetAddress' => '5 Verona Drive',
-            'addressLocality' => 'Wentworth Point',
-            'addressRegion' => 'NSW',
-            'postalCode' => '2127',
-            'addressCountry' => 'AU',
-        ],
         'areaServed' => [
             'Wentworth Point',
             'Rhodes',
@@ -189,14 +180,6 @@ function service_schema(string $name, string $url, string $area = 'Wentworth Poi
         'serviceType' => 'Private piano lessons',
         'areaServed' => $area,
         'availableChannel' => [
-            [
-                '@type' => 'ServiceChannel',
-                'serviceLocation' => [
-                    '@type' => 'Place',
-                    'name' => 'Fortepiano Academy Wentworth Point studio',
-                    'address' => SITE_ADDRESS,
-                ],
-            ],
             [
                 '@type' => 'ServiceChannel',
                 'serviceLocation' => [
