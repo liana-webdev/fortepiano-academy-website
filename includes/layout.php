@@ -101,7 +101,7 @@ function render_header(string $active = ''): void
     <div class="container service-line__row">
         <span>Sydney piano school</span>
         <div class="service-line__links">
-            <a href="/piano-lessons-wentworth-point">Wentworth Point studio</a>
+            <a href="/piano-lessons-wentworth-point">Wentworth Point &amp; nearby suburbs</a>
             <span>At-home lessons available</span>
         </div>
     </div>
@@ -174,7 +174,7 @@ function render_footer(): void
             <span>Admissions &amp; enquiries</span>
             <a href="mailto:<?= e(SITE_EMAIL) ?>"<?= tracking_attrs('email_click', ['page_type' => 'footer', 'cta_position' => 'footer']) ?>><?= e(SITE_EMAIL) ?></a>
             <a href="tel:<?= e(SITE_PHONE_LINK) ?>"<?= tracking_attrs('phone_click', ['page_type' => 'footer', 'cta_position' => 'footer']) ?>><?= e(SITE_PHONE) ?></a>
-            <address><?= e(SITE_ADDRESS) ?></address>
+            <p>Home lessons in selected Sydney suburbs</p>
         </div>
         <nav class="footer__nav" aria-label="Footer">
             <a href="/programs">Programs</a>
@@ -284,27 +284,19 @@ function render_contact_form(string $pageType, string $submitLabel = 'Send Enqui
         </select>
     </label>
     <?php endif; ?>
-    <label class="field">
-        <span>Preferred Lesson Location</span>
-        <select name="lesson_location" required>
-            <option value="">Choose one</option>
-            <option>Wentworth Point studio</option>
-            <option>At my home</option>
-            <option>Not sure yet</option>
-        </select>
-    </label>
+    <input type="hidden" name="lesson_location" value="At my home">
     <label class="field">
         <span>Availability</span>
         <input type="text" name="availability" placeholder="Preferred days or times">
     </label>
     <?php if ($assessment): ?>
-    <details data-assessment-home>
+    <details data-assessment-home open>
         <summary>At-home lesson details</summary>
         <div class="stack gap-s">
     <?php endif; ?>
     <label class="field">
-        <span>Home Suburb / Nearest Cross Street</span>
-        <input type="text" name="home_location" placeholder="For an at-home lesson travel quote">
+        <span>Suburb</span>
+        <input type="text" name="home_location" placeholder="e.g. Wentworth Point"<?= $assessment ? ' required' : '' ?>>
     </label>
     <label class="field">
         <span>Piano Available at Home</span>
@@ -313,7 +305,6 @@ function render_contact_form(string $pageType, string $submitLabel = 'Send Enqui
             <option>Acoustic piano</option>
             <option>Digital piano</option>
             <option>Not yet - I need advice</option>
-            <option>Not applicable - studio lessons</option>
         </select>
     </label>
     <?php if ($assessment): ?>
