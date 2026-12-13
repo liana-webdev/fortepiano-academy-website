@@ -67,7 +67,7 @@ render_header('/faculty');
             </header>
             <div class="grid grid--3 grid--gap-l">
                 <article class="card"><h3>Training and background</h3><p>Liana completed a full Russian music-school pathway in Moscow, including piano, performance, solfeggio, music literature and choir.</p></article>
-                <article class="card"><h3>Teaching approach</h3><p>Lessons are structured, warm and serious about progress, whether taught at the Wentworth Point studio or on the student's piano at home.</p></article>
+                <article class="card"><h3>Teaching approach</h3><p>Lessons are structured, warm and serious about progress, with a clear practice plan for the student to follow between lessons.</p></article>
                 <article class="card"><h3>Academy leadership</h3><p>Liana leads assessment, student placement, term planning and the development of shared teaching and reporting standards.</p></article>
             </div>
         </div>

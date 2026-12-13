@@ -5,7 +5,7 @@ global $pricing, $programs;
 $page = [
     'path' => '/',
     'title' => 'Fortepiano Academy | Piano School in Wentworth Point, Sydney',
-    'description' => 'Serious one-to-one piano education at the Wentworth Point studio and in selected Sydney suburbs through the Foundation and Development programs.',
+    'description' => 'Private piano lessons at home in Wentworth Point and nearby Sydney suburbs. Weekly lessons for children, teens and adults, from beginners to AMEB preparation.',
     'image' => '/img/Aveena%20February%202022.jpg',
     'body_class' => 'home-editorial',
     'preload_image' => [
@@ -28,7 +28,7 @@ $homeFaqs = [
     ['q' => 'How do we begin?', 'a' => 'Begin with the $40 Initial Assessment. It is a real teaching session used to understand level, readiness, goals and the most suitable program and lesson length.'],
     ['q' => 'What is the difference between Foundation and Development?', 'a' => $programs['foundation']['frequency'] . ' in Foundation, with more independent practice between lessons. ' . $programs['development']['frequency'] . ' in Development, with closer accountability, regular reporting and stronger AMEB preparation support where appropriate.'],
     ['q' => 'Are AMEB exams compulsory?', 'a' => 'No. AMEB preparation is available where it suits the student\'s goals and readiness. Recitals, musicianship, technique and repertoire remain meaningful forms of progress without a fixed examination timeline.'],
-    ['q' => 'Where are lessons taught?', 'a' => 'Lessons are available at the Wentworth Point studio and at students\' homes across selected surrounding suburbs, subject to teacher, schedule and travel availability. Any travel fee is quoted and confirmed before booking.'],
+    ['q' => 'Where are lessons taught?', 'a' => 'We teach at students\' homes in Wentworth Point and selected nearby suburbs, subject to teacher and schedule availability. Any travel fee is quoted and confirmed before booking.'],
 ];
 $reviews = academy_reviews();
 
@@ -40,11 +40,11 @@ render_header('/');
         <div class="editorial-inner fa-hero__grid">
             <div class="fa-hero__copy">
                 <p class="fa-eyebrow">Piano education &middot; Children, teenagers and adults</p>
-                <h1 id="home-title">A serious piano education, made <em>clear.</em></h1>
-                <p class="fa-hero__intro">One-to-one piano lessons at the Wentworth Point studio and in students' homes across selected Sydney suburbs. Begin with an Initial Assessment, then enter Foundation or Development according to goals, readiness and support needed.</p>
+                <h1 id="home-title">Private piano lessons <em>at home.</em></h1>
+                <p class="fa-hero__intro">Learn on your own piano in Wentworth Point and nearby suburbs. Start from scratch, return to playing or prepare for AMEB with a clear plan for what to practise between lessons.</p>
                 <div class="fa-actions">
-                    <a class="fa-button fa-button--primary" href="/initial-assessment#book"<?= tracking_attrs('book_assessment_click', ['page_type' => 'home', 'cta_position' => 'hero', 'cta_label' => 'Book Initial Assessment']) ?>>
-                        <span>Book Initial Assessment</span><span aria-hidden="true">&rarr;</span>
+                    <a class="fa-button fa-button--primary" href="/initial-assessment#book"<?= tracking_attrs('book_assessment_click', ['page_type' => 'home', 'cta_position' => 'hero', 'cta_label' => 'Ask about lesson times']) ?>>
+                        <span>Ask about lesson times</span><span aria-hidden="true">&rarr;</span>
                     </a>
                     <a class="fa-button fa-button--secondary" href="/programs">Compare Programs</a>
                 </div>
@@ -230,9 +230,9 @@ render_header('/');
                 </figure>
                 <div>
                     <p class="fa-eyebrow">Sydney lessons, one academy structure</p>
-                    <h2 id="locations-title">At the studio or on the student's own piano.</h2>
+                    <h2 id="locations-title">Learn on the piano you practise on.</h2>
                     <div class="fa-location-pair">
-                        <article><span>Studio / 2127</span><h3>Wentworth Point</h3><p>A focused studio environment with the piano and teaching setup ready for each session.</p><a href="/piano-lessons-wentworth-point">Studio details</a></article>
+                        <article><span>Wentworth Point &amp; nearby suburbs</span><h3>Find a weekly time</h3><p>Tell us your suburb, who is learning and when you are available. Morning enquiries from adult beginners and returning players are welcome.</p><a href="/piano-lessons-wentworth-point">View the lesson area</a></article>
                         <article><span>Selected suburbs</span><h3>Lessons at home</h3><p>At-home lessons are subject to teacher and travel availability. Any travel fee is quoted and confirmed before booking.</p><a href="/contact">Request a travel quote</a></article>
                     </div>
                 </div>
@@ -270,7 +270,7 @@ render_header('/');
             <div class="fa-admissions-card fa-iridescent-frame">
                 <div class="fa-admissions-price"><span>Initial Assessment</span><strong><?= e(money($pricing['assessment'])) ?></strong><small>30 minutes</small></div>
                 <ul>
-                    <li>Wentworth Point studio or at home</li>
+                    <li>At your home, subject to availability</li>
                     <li>Program and lesson-length recommendation</li>
                     <li>Next-step outline within 24 hours</li>
                     <li>Program Setup only if continuing</li>

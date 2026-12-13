@@ -196,15 +196,15 @@ function field_error(array $errors, string $key): string
     <div class="shell location-grid">
       <figure>
         <img src="assets/img/studio-detail.webp" width="1200" height="900" alt="One-to-one piano teaching in a studio setting" loading="lazy">
-        <figcaption><span>Wentworth Point studio</span><span>Structured one-to-one lessons</span></figcaption>
+        <figcaption><span>Fortepiano Academy</span><span>Structured one-to-one lessons</span></figcaption>
       </figure>
       <div class="location-copy">
-        <p class="eyebrow"><span></span> Studio &amp; home lessons</p>
-        <h2>Learn from<br>Wentworth Point<br>or at home</h2>
-        <p>Lessons are available at the Wentworth Point studio, with selected home-lesson options in relevant Sydney areas, subject to location and travel fees.</p>
+        <p class="eyebrow"><span></span> At-home piano lessons</p>
+        <h2>Learn at home</h2>
+        <p>Book an assessment at your home in Wentworth Point or a nearby suburb, subject to teacher availability. We confirm any travel fee before booking.</p>
         <div class="location-options">
-          <div><span>01</span><strong>Wentworth Point studio</strong></div>
-          <div><span>02</span><strong>Relevant Sydney areas</strong></div>
+          <div><span>01</span><strong>Wentworth Point</strong></div>
+          <div><span>02</span><strong>Selected nearby suburbs</strong></div>
         </div>
       </div>
     </div>
@@ -280,7 +280,7 @@ function field_error(array $errors, string $key): string
               <label for="lesson_location">Preferred lesson location <span>*</span></label>
               <select id="lesson_location" name="lesson_location" required<?= field_error($errors, 'lesson_location') ?>>
                 <option value="">Choose an option</option>
-                <?php foreach (['Wentworth Point studio','Home lesson','Open to either'] as $location): ?><option value="<?= e($location) ?>"<?= (($values['lesson_location'] ?? '') === $location) ? ' selected' : '' ?>><?= e($location) ?></option><?php endforeach; ?>
+                <?php foreach (['Home lesson'] as $location): ?><option value="<?= e($location) ?>"<?= (($values['lesson_location'] ?? '') === $location) ? ' selected' : '' ?>><?= e($location) ?></option><?php endforeach; ?>
               </select>
               <?php if (isset($errors['lesson_location'])): ?><p class="field-error" id="lesson_location-error"><?= e($errors['lesson_location']) ?></p><?php endif; ?>
             </div>

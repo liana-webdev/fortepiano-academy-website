@@ -9,9 +9,6 @@ $localPages = [
         'h1' => 'Structured piano lessons in Wentworth Point',
         'area' => 'Wentworth Point',
         'label' => 'Wentworth Point',
-        'intro' => 'Fortepiano Academy is based in Wentworth Point and offers structured one-to-one piano education for families who want clear progression, strong technique and long-term direction.',
-        'honesty' => 'Lessons are taught from the Wentworth Point studio.',
-        'service_area' => 'The studio serves Wentworth Point families and nearby suburbs including Rhodes, Sydney Olympic Park, Newington, Homebush and Lidcombe.',
         'faq_area' => 'Wentworth Point',
     ],
     'piano-lessons-rhodes' => [
@@ -21,9 +18,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Rhodes',
         'area' => 'Rhodes',
         'label' => 'Rhodes',
-        'intro' => 'Fortepiano Academy is based in Wentworth Point and is convenient for Rhodes families seeking structured piano lessons with clear assessment-led progress.',
-        'honesty' => 'The studio is not located in Rhodes; it is based nearby in Wentworth Point.',
-        'service_area' => 'Families from Rhodes can access a nearby Wentworth Point studio for individual piano lessons, assessment and AMEB-aligned pathways.',
         'faq_area' => 'Rhodes',
     ],
     'piano-lessons-sydney-olympic-park' => [
@@ -33,9 +27,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Sydney Olympic Park',
         'area' => 'Sydney Olympic Park',
         'label' => 'Sydney Olympic Park',
-        'intro' => 'Fortepiano Academy welcomes families from Sydney Olympic Park who want structured one-to-one piano tuition near their area.',
-        'honesty' => 'The studio is based in Wentworth Point, serving families from Sydney Olympic Park and nearby areas.',
-        'service_area' => 'The Wentworth Point studio is designed for focused individual lessons and is convenient for many nearby Sydney Olympic Park families.',
         'faq_area' => 'Sydney Olympic Park',
     ],
     'piano-lessons-newington' => [
@@ -45,9 +36,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Newington',
         'area' => 'Newington',
         'label' => 'Newington',
-        'intro' => 'Fortepiano Academy is based in Wentworth Point and is convenient for Newington families looking for structured one-to-one piano tuition.',
-        'honesty' => 'The studio is not located in Newington; lessons are taught nearby from Wentworth Point.',
-        'service_area' => 'Families from Newington can access a nearby Wentworth Point studio for individual piano lessons, assessment and AMEB-aligned pathways.',
         'faq_area' => 'Newington',
     ],
     'piano-lessons-meadowbank' => [
@@ -57,9 +45,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Meadowbank',
         'area' => 'Meadowbank',
         'label' => 'Meadowbank',
-        'intro' => 'Fortepiano Academy serves Meadowbank families from a focused Wentworth Point studio with structured one-to-one piano education.',
-        'honesty' => 'The studio is based in Wentworth Point, not Meadowbank.',
-        'service_area' => 'Meadowbank families looking for nearby structured piano lessons can begin with an Initial Assessment at the Wentworth Point studio.',
         'faq_area' => 'Meadowbank',
     ],
     'piano-lessons-ryde' => [
@@ -69,9 +54,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Ryde',
         'area' => 'Ryde',
         'label' => 'Ryde',
-        'intro' => 'Fortepiano Academy welcomes Ryde families seeking serious, structured piano lessons near their area.',
-        'honesty' => 'Lessons are held at the Wentworth Point studio rather than in Ryde.',
-        'service_area' => 'Ryde families can use the Wentworth Point studio for focused one-to-one piano education, program placement and long-term pathway planning.',
         'faq_area' => 'Ryde',
     ],
     'piano-lessons-silverwater' => [
@@ -81,9 +63,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Silverwater',
         'area' => 'Silverwater',
         'label' => 'Silverwater',
-        'intro' => 'Fortepiano Academy is convenient for Silverwater families who want piano lessons with structure, accountability and visible progress.',
-        'honesty' => 'The studio is located in Wentworth Point, not Silverwater.',
-        'service_area' => 'Families from Silverwater can begin with an Initial Assessment at the nearby Wentworth Point studio.',
         'faq_area' => 'Silverwater',
     ],
     'piano-lessons-concord-west' => [
@@ -93,9 +72,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Concord West',
         'area' => 'Concord West',
         'label' => 'Concord West',
-        'intro' => 'Fortepiano Academy supports Concord West families looking for a nearby structured piano pathway in a focused one-to-one studio setting.',
-        'honesty' => 'Lessons are taught from the Wentworth Point studio, not from Concord West.',
-        'service_area' => 'Concord West families can access structured piano lessons, Initial Assessment and program placement at Fortepiano Academy in Wentworth Point.',
         'faq_area' => 'Concord West',
     ],
     'piano-lessons-melrose-park' => [
@@ -105,9 +81,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Melrose Park',
         'area' => 'Melrose Park',
         'label' => 'Melrose Park',
-        'intro' => 'Fortepiano Academy is convenient for Melrose Park families seeking structured piano lessons and long-term musical development.',
-        'honesty' => 'The studio is based in Wentworth Point and serves families from Melrose Park and nearby areas.',
-        'service_area' => 'Melrose Park families can start with a clear Initial Assessment and receive a recommended piano program pathway.',
         'faq_area' => 'Melrose Park',
     ],
     'piano-lessons-ermington' => [
@@ -117,9 +90,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Ermington',
         'area' => 'Ermington',
         'label' => 'Ermington',
-        'intro' => 'Fortepiano Academy welcomes Ermington families who want structured piano education near their area.',
-        'honesty' => 'Lessons are held at the Wentworth Point studio, not in Ermington.',
-        'service_area' => 'Families from Ermington can access a nearby structured piano pathway through Fortepiano Academy in Wentworth Point.',
         'faq_area' => 'Ermington',
     ],
     'piano-lessons-north-strathfield' => [
@@ -129,9 +99,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near North Strathfield',
         'area' => 'North Strathfield',
         'label' => 'North Strathfield',
-        'intro' => 'Fortepiano Academy serves North Strathfield families looking for structured one-to-one piano lessons near their area.',
-        'honesty' => 'The studio is based in Wentworth Point, not North Strathfield.',
-        'service_area' => 'North Strathfield families can begin with assessment-led placement at the Wentworth Point studio.',
         'faq_area' => 'North Strathfield',
     ],
     'piano-lessons-liberty-grove' => [
@@ -141,9 +108,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Liberty Grove',
         'area' => 'Liberty Grove',
         'label' => 'Liberty Grove',
-        'intro' => 'Fortepiano Academy is convenient for Liberty Grove families who want calm, structured and serious piano education.',
-        'honesty' => 'Lessons are held at the Wentworth Point studio, not in Liberty Grove.',
-        'service_area' => 'Liberty Grove families can access Initial Assessment, program placement and structured one-to-one piano lessons in Wentworth Point.',
         'faq_area' => 'Liberty Grove',
     ],
     'piano-lessons-homebush' => [
@@ -153,9 +117,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Homebush',
         'area' => 'Homebush',
         'label' => 'Homebush',
-        'intro' => 'Fortepiano Academy welcomes Homebush families seeking a structured piano pathway near their area.',
-        'honesty' => 'The studio is located in Wentworth Point, not Homebush.',
-        'service_area' => 'Homebush families can begin with a guided Initial Assessment at Fortepiano Academy in Wentworth Point.',
         'faq_area' => 'Homebush',
     ],
     'piano-lessons-lidcombe' => [
@@ -165,9 +126,6 @@ $localPages = [
         'h1' => 'Structured piano lessons near Lidcombe',
         'area' => 'Lidcombe',
         'label' => 'Lidcombe',
-        'intro' => 'Fortepiano Academy serves Lidcombe families who want piano lessons with clear structure, calm teaching and long-term direction.',
-        'honesty' => 'Lessons are held at the Wentworth Point studio, not in Lidcombe.',
-        'service_area' => 'Lidcombe families can access structured one-to-one piano education, assessment and program recommendations through the Wentworth Point studio.',
         'faq_area' => 'Lidcombe',
     ],
 ];

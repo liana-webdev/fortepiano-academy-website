@@ -34,8 +34,8 @@ render_header('/pricing');
                 <p>Foundation and Development tuition options are recommended after placement, together with the lesson length that fits the student.</p>
             </article>
             <article class="card card--glass">
-                <h2>Studio or at home</h2>
-                <p>Studio and selected at-home options are discussed after assessment. Any travel requirements are quoted and confirmed before booking.</p>
+                <h2>Home lessons</h2>
+                <p>Ask for a tuition estimate and confirm any travel fees before you book an assessment.</p>
             </article>
         </div>
     </section>

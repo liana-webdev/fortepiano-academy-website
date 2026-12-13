@@ -4,7 +4,7 @@ global $pricing, $programs;
 $page = [
     'path' => '/initial-assessment',
     'title' => 'Initial Piano Assessment | Fortepiano Academy',
-    'description' => 'Book an Initial Piano Assessment at the Wentworth Point studio or in your home to receive a recommended piano program pathway.',
+    'description' => 'Book an Initial Piano Assessment at home in Wentworth Point or nearby suburbs to receive a recommended piano program pathway.',
     'schema' => [business_schema(), service_schema('Initial Piano Assessment', '/initial-assessment'), breadcrumb_schema([['label' => 'Home', 'href' => '/'], ['label' => 'Initial Assessment', 'href' => '/initial-assessment']])],
 ];
 $faqs = [
@@ -24,9 +24,9 @@ render_header('/initial-assessment');
             <div class="assessment-hero__copy stack gap-m">
                 <p class="article-meta">First step</p>
                 <h1>Initial Piano Assessment</h1>
-                <p class="lead"><?= e(money($pricing['assessment'])) ?> assessment lesson at the Wentworth Point studio or in your home for placement, readiness and pathway recommendation.</p>
-                <p>The Initial Assessment is a combined trial lesson and assessment, not a casual try-and-see lesson. It helps determine current level, learning style, readiness, goals and the most suitable starting pathway.</p>
-                <p><strong>The assessment comes first.</strong> Program placement and ongoing tuition options are recommended afterwards.</p>
+                <p class="lead"><?= e(money($pricing['assessment'])) ?> for a 30-minute first lesson at home. We’ll check your suburb and available times before booking.</p>
+                <p>During the first lesson, we’ll play together and find a starting point that feels achievable. Afterwards we’ll recommend a lesson length and what to practise first.</p>
+                <p>Tell us your suburb, who is learning and what you’d like to achieve. We’ll confirm availability and can give you a tuition estimate before you decide whether to book.</p>
                 <p class="assessment-placement-note">Placement is into Foundation (<?= e($programs['foundation']['frequency_short']) ?>) or Development (<?= e($programs['development']['frequency_short']) ?>).</p>
                 <a class="btn btn--primary" href="#book"<?= tracking_attrs('book_assessment_click', ['page_type' => 'assessment', 'cta_position' => 'hero', 'cta_label' => 'Book Initial Assessment']) ?>>Book Initial Assessment</a>
             </div>
@@ -47,13 +47,13 @@ render_header('/initial-assessment');
                     <h2>Program Setup and enrolment</h2>
                     <p>Program Setup applies only if you continue. It covers enrolment setup, terms, and preparation of an individual term plan.</p>
                     <p>A clear beginning makes everything easier: enquiry, Initial Assessment, recommendation, Program Setup, individual term plan, then lessons begin.</p>
-                    <p>For an at-home assessment, provide your suburb and nearest cross street. Any travel fee is quoted and confirmed before booking.</p>
+                    <p>Share your suburb so we can check the route. We will confirm any travel fee before booking.</p>
                     <div class="program-frequency-summary" aria-label="Program lesson frequency comparison">
                         <div><strong>Foundation</strong><span><?= e($programs['foundation']['frequency']) ?></span><p><?= e($programs['foundation']['benefit']) ?></p></div>
                         <div><strong>Development</strong><span><?= e($programs['development']['frequency']) ?></span><p><?= e($programs['development']['benefit']) ?></p></div>
                     </div>
                 </div>
-                <?php render_contact_form('assessment', 'Book Initial Assessment'); ?>
+                <?php render_contact_form('assessment', 'Ask about lesson times'); ?>
             </div>
         </div>
     </section>

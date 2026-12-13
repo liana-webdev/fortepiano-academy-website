@@ -27,7 +27,7 @@ $page = [
     ],
 ];
 $faqs = [
-    ['q' => 'Are at-home lessons available in ' . $local['faq_area'] . '?', 'a' => 'At-home lessons may be available in ' . $local['faq_area'] . ', subject to teacher, schedule and travel availability. Studio lessons are also available in Wentworth Point.'],
+    ['q' => 'Are at-home lessons available in ' . $local['faq_area'] . '?', 'a' => 'At-home lessons may be available in ' . $local['faq_area'] . ', subject to teacher, schedule and travel availability.'],
     ['q' => 'How is travel arranged for ' . $local['faq_area'] . '?', 'a' => 'Provide your suburb and nearest cross street. Any travel fee is quoted and confirmed before booking.'],
     ['q' => 'Do students from ' . $local['faq_area'] . ' prepare for AMEB?', 'a' => 'Yes. AMEB-aligned preparation is available where it suits the student goals and readiness.'],
     ['q' => 'How do families from ' . $local['faq_area'] . ' begin?', 'a' => 'Begin with the Initial Assessment so the academy can recommend the right pathway and lesson length.'],
@@ -43,8 +43,7 @@ render_header('');
                 <div class="stack gap-m">
                     <p class="article-meta">Piano lessons for <?= e($local['label']) ?> families</p>
                     <h1><?= e($local['h1']) ?></h1>
-                    <p class="lead"><?= e($local['intro']) ?></p>
-                    <p><strong><?= e($local['honesty']) ?></strong> <?= e($local['service_area']) ?></p>
+                    <p class="lead">We offer one-to-one piano lessons at home in <?= e($local['faq_area']) ?>, subject to teacher availability. Each lesson ends with a clear practice plan.</p>
                     <div class="actions">
                         <a class="btn btn--primary" href="/initial-assessment#book"<?= tracking_attrs('local_page_cta_click', ['page_type' => 'local', 'suburb_context' => $local['area'], 'cta_position' => 'hero']) ?>>Book Initial Assessment</a>
                         <a class="btn btn--ghost" href="/programs">View Programs</a>
@@ -68,7 +67,7 @@ render_header('');
     </section>
     <section class="section">
         <div class="section__content container grid grid--3 grid--gap-l">
-            <article class="card"><h2>Lessons in your area</h2><p>Families in <?= e($local['label']) ?> can request an at-home lesson, or attend the Wentworth Point studio.</p></article>
+            <article class="card"><h2>Lessons in your area</h2><p>Families in <?= e($local['label']) ?> can request an at-home lesson.</p></article>
             <article class="card"><h2>What makes lessons structured</h2><p>Students follow assessment-led placement, term planning, practice diaries, progress feedback and clear next steps.</p></article>
             <article class="card"><h2>AMEB pathway</h2><p>AMEB preparation is available when it suits the student level, goals and readiness.</p></article>
         </div>
@@ -96,7 +95,7 @@ render_header('');
             <div class="stack gap-s">
                 <h2>Faculty standards and results</h2>
                 <p>Fortepiano Academy is built around structured pathways, AMEB-aligned progress, term plans and a calm professional learning environment led by Founder &amp; Head Teacher Liana Pavlicheva.</p>
-                <p>Studio and at-home lessons are available for <?= e($local['label']) ?> families. Home visits are subject to schedule, travel time and suitable access.</p>
+                <p>Home lesson enquiries are welcome from <?= e($local['label']) ?> families. Home visits are subject to schedule, travel time and suitable access.</p>
             </div>
         </div>
     </section>

@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/layout.php';
 $page = [
     'path' => '/blog',
     'title' => 'Piano Lessons Blog | Fortepiano Academy Wentworth Point',
-    'description' => 'Piano learning advice from Fortepiano Academy, offering structured lessons at the Wentworth Point studio or in your home.',
+    'description' => 'Piano learning advice from Fortepiano Academy, offering structured lessons at home in Wentworth Point and nearby suburbs.',
     'image' => '/images/beginner-piano-lesson.jpg',
     'preload_image' => [
         'base' => '/images/responsive/beginner-lesson',
@@ -33,7 +33,7 @@ render_header('/blog');
                 <div class="stack gap-m">
                     <p class="article-meta">Resources</p>
                     <h1>Piano lesson advice for families</h1>
-                    <p class="lead">Practical guidance for parents choosing structured piano lessons at the Wentworth Point studio or in the comfort of home.</p>
+                    <p class="lead">Practical guidance for parents choosing structured piano lessons at home.</p>
                     <div class="actions">
                         <a class="btn btn--primary" href="/initial-assessment#book"<?= tracking_attrs('book_assessment_click', ['page_type' => 'blog', 'cta_position' => 'hero', 'cta_label' => 'Book Initial Assessment']) ?>>Book Initial Assessment</a>
                         <a class="btn btn--ghost" href="/">Explore Fortepiano Academy</a>

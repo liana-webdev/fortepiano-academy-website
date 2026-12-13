@@ -17,7 +17,7 @@ render_header('/programs');
             <div class="stack gap-m">
                 <p class="article-meta">Foundation and Development</p>
                 <h1>Programs built for structured progress</h1>
-                <p class="lead">Fortepiano Academy uses programs because meaningful piano progress needs a pathway, whether lessons take place at the studio or in your home.</p>
+                <p class="lead">Each student follows an individual plan for lessons and practice at home.</p>
                 <p>You do not need to choose a program before starting. The Initial Assessment is used to understand the student&rsquo;s level, goals and recommended lesson pathway.</p>
                 <div class="actions">
                     <a class="btn btn--primary" href="/initial-assessment#book"<?= tracking_attrs('book_assessment_click', ['page_type' => 'programs', 'cta_position' => 'hero', 'cta_label' => 'Book Initial Assessment']) ?>>Book Initial Assessment</a>
@@ -29,8 +29,8 @@ render_header('/programs');
     <section class="section section--compact">
         <div class="section__content container">
             <div class="card card--glass">
-                <h2>Choose studio or at-home lessons</h2>
-                <p>Both programs are available at the Wentworth Point studio or at your home in a listed surrounding suburb, subject to availability. Any travel fee for at-home lessons is quoted and confirmed before booking.</p>
+                <h2>Learn at home</h2>
+                <p>Both programs are available at home in Wentworth Point and selected nearby suburbs, subject to availability. Any travel fee for at-home lessons is quoted and confirmed before booking.</p>
             </div>
         </div>
     </section>
